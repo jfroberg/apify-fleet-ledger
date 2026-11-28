@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-27T21:57:15.436176+00:00",
+  "generatedAt": "2026-11-28T20:54:10.294226+00:00",
   "account": {
     "username": "umich_bf_procurement",
     "planBasePriceUsd": 199,
@@ -14,8 +14,8 @@
     "maxMonthlyUsageUsd": 500
   },
   "current": {
-    "monthlyUsageUsd": 0.22379262390949506,
-    "monthlyActorComputeUnits": 0.34411916666666664,
+    "monthlyUsageUsd": 0.3348984798077111,
+    "monthlyActorComputeUnits": 0.5102477777777777,
     "monthlyResidentialProxyGbytes": 0,
     "actorCount": 42
   },
@@ -47,8 +47,8 @@
       "name": "Fisher Scientific",
       "actorId": "2fxV4yIi7vVBJyr0v",
       "inLocalRepo": true,
-      "cloudRuns": 25,
-      "lifetimeUsd": 23.7798,
+      "cloudRuns": 24,
+      "lifetimeUsd": 22.3601,
       "referenceRun": {
         "status": "FAILED",
         "usd": 2.6070423962850606,
@@ -70,8 +70,8 @@
       "name": "CST",
       "actorId": "4WnfDZ2qY3ptiDe0J",
       "inLocalRepo": true,
-      "cloudRuns": 2,
-      "lifetimeUsd": 0.3548,
+      "cloudRuns": 1,
+      "lifetimeUsd": 0.1778,
       "referenceRun": {
         "status": "SUCCEEDED",
         "usd": 0.17778111064050858,
@@ -85,8 +85,8 @@
       "name": "Ferguson",
       "actorId": "zWa1i5e0cr8H50URs",
       "inLocalRepo": true,
-      "cloudRuns": 3,
-      "lifetimeUsd": 8.1532,
+      "cloudRuns": 2,
+      "lifetimeUsd": 5.8148,
       "referenceRun": {
         "status": "FAILED",
         "usd": 3.197001240076569,
@@ -100,13 +100,13 @@
       "name": "AVI",
       "actorId": "YYlwdzDbZjqydFcJQ",
       "inLocalRepo": true,
-      "cloudRuns": 2,
-      "lifetimeUsd": 0.027,
+      "cloudRuns": 1,
+      "lifetimeUsd": 0.0134,
       "referenceRun": {
         "status": "SUCCEEDED",
-        "usd": 0.01362342279237542,
-        "startedAt": "2026-10-26T17:12:30.443Z",
-        "cu": 0.073,
+        "usd": 0.013407779366520708,
+        "startedAt": "2026-10-29T13:02:04.706Z",
+        "cu": 0.072,
         "durationMin": 1.1,
         "proxyGb": 0
       }
@@ -115,8 +115,8 @@
       "name": "Grainger",
       "actorId": "31dvRegfepkUTcWOf",
       "inLocalRepo": true,
-      "cloudRuns": 11,
-      "lifetimeUsd": 21.0584,
+      "cloudRuns": 10,
+      "lifetimeUsd": 20.821,
       "referenceRun": {
         "status": "SUCCEEDED",
         "usd": 19.758195457971063,
@@ -130,8 +130,8 @@
       "name": "Imperial Bag & Paper",
       "actorId": "dBpwb6p4tXuan7yvt",
       "inLocalRepo": true,
-      "cloudRuns": 11,
-      "lifetimeUsd": 0.7371,
+      "cloudRuns": 9,
+      "lifetimeUsd": 0.6359,
       "referenceRun": {
         "status": "TIMED-OUT",
         "usd": 0.21661718584207354,
@@ -145,14 +145,14 @@
       "name": "Jagger (CDW)",
       "actorId": "6wMU6OugwLeUsxKT9",
       "inLocalRepo": true,
-      "cloudRuns": 3,
-      "lifetimeUsd": 1.7148,
+      "cloudRuns": 1,
+      "lifetimeUsd": 0.8022,
       "referenceRun": {
         "status": "SUCCEEDED",
-        "usd": 0.8951583403593099,
-        "startedAt": "2026-10-26T17:12:30.455Z",
-        "cu": 5.053,
-        "durationMin": 75.8,
+        "usd": 0.8022268516645261,
+        "startedAt": "2026-10-29T10:47:04.962Z",
+        "cu": 4.554,
+        "durationMin": 68.3,
         "proxyGb": 0
       }
     },
@@ -160,8 +160,8 @@
       "name": "Sigma-Aldrich",
       "actorId": "0fvgR1JjbvEef0feD",
       "inLocalRepo": true,
-      "cloudRuns": 9,
-      "lifetimeUsd": 2.26,
+      "cloudRuns": 6,
+      "lifetimeUsd": 2.2113,
       "referenceRun": {
         "status": "SUCCEEDED",
         "usd": 2.1269085828934378,
@@ -175,8 +175,8 @@
       "name": "Staples",
       "actorId": "6TdbGbcy7ZS2C1iMa",
       "inLocalRepo": true,
-      "cloudRuns": 4,
-      "lifetimeUsd": 10.4045,
+      "cloudRuns": 3,
+      "lifetimeUsd": 6.9498,
       "referenceRun": {
         "status": "SUCCEEDED",
         "usd": 3.5963830361838722,
@@ -190,8 +190,8 @@
       "name": "IDT",
       "actorId": "MSOzQ9fvzcd2EuG8D",
       "inLocalRepo": false,
-      "cloudRuns": 2,
-      "lifetimeUsd": 0.0167,
+      "cloudRuns": 1,
+      "lifetimeUsd": 0.0087,
       "referenceRun": {
         "status": "SUCCEEDED",
         "usd": 0.008677831948641076,
