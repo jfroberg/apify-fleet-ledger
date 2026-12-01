@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-29T21:17:04.251584+00:00",
+  "generatedAt": "2026-12-01T03:50:06.320955+00:00",
   "account": {
     "username": "umich_bf_procurement",
     "planBasePriceUsd": 199,
@@ -11,13 +11,13 @@
     "endAt": "2026-12-25T23:59:59.999Z"
   },
   "limits": {
-    "maxMonthlyUsageUsd": 500
+    "maxMonthlyUsageUsd": 1000
   },
   "current": {
-    "monthlyUsageUsd": 0.4483255926151649,
-    "monthlyActorComputeUnits": 0.6828666666666666,
+    "monthlyUsageUsd": 127.45544135564991,
+    "monthlyActorComputeUnits": 604.6855613888895,
     "monthlyResidentialProxyGbytes": 0,
-    "actorCount": 42
+    "actorCount": 44
   },
   "actors": [
     {
@@ -47,8 +47,8 @@
       "name": "Fisher Scientific",
       "actorId": "2fxV4yIi7vVBJyr0v",
       "inLocalRepo": true,
-      "cloudRuns": 24,
-      "lifetimeUsd": 22.3601,
+      "cloudRuns": 34,
+      "lifetimeUsd": 30.1972,
       "referenceRun": {
         "status": "FAILED",
         "usd": 2.6070423962850606,
@@ -190,12 +190,12 @@
       "name": "IDT",
       "actorId": "MSOzQ9fvzcd2EuG8D",
       "inLocalRepo": false,
-      "cloudRuns": 1,
-      "lifetimeUsd": 0.0087,
+      "cloudRuns": 2,
+      "lifetimeUsd": 0.0242,
       "referenceRun": {
         "status": "SUCCEEDED",
-        "usd": 0.008677831948641076,
-        "startedAt": "2026-10-29T12:57:04.652Z",
+        "usd": 0.015511626177189415,
+        "startedAt": "2026-11-30T15:06:42.707Z",
         "cu": 0.042,
         "durationMin": 2.5,
         "proxyGb": 0
