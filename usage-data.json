@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-03T15:51:04.329040+00:00",
+  "generatedAt": "2026-12-04T21:28:37.146658+00:00",
   "account": {
     "username": "umich_bf_procurement",
     "planBasePriceUsd": 199,
@@ -14,9 +14,9 @@
     "maxMonthlyUsageUsd": 1000
   },
   "current": {
-    "monthlyUsageUsd": 173.75789267090215,
-    "monthlyActorComputeUnits": 842.9647265972242,
-    "monthlyResidentialProxyGbytes": 0,
+    "monthlyUsageUsd": 332.55457582245253,
+    "monthlyActorComputeUnits": 1637.0699408333357,
+    "monthlyResidentialProxyGbytes": 0.21801184583455324,
     "actorCount": 44
   },
   "actors": [
@@ -40,8 +40,8 @@
       "name": "Fisher Scientific",
       "actorId": "2fxV4yIi7vVBJyr0v",
       "inLocalRepo": true,
-      "cloudRuns": 12,
-      "lifetimeUsd": 10.0757,
+      "cloudRuns": 31,
+      "lifetimeUsd": 22.9882,
       "referenceRun": {
         "status": "FAILED",
         "usd": 1.4645696100892829,
@@ -63,16 +63,23 @@
       "name": "CST",
       "actorId": "4WnfDZ2qY3ptiDe0J",
       "inLocalRepo": true,
-      "cloudRuns": 0,
-      "lifetimeUsd": 0,
-      "referenceRun": null
+      "cloudRuns": 1,
+      "lifetimeUsd": 0.1933,
+      "referenceRun": {
+        "status": "SUCCEEDED",
+        "usd": 0.19326480211228356,
+        "startedAt": "2026-12-03T18:24:09.505Z",
+        "cu": 0.221,
+        "durationMin": 3.3,
+        "proxyGb": 0
+      }
     },
     {
       "name": "Ferguson",
       "actorId": "zWa1i5e0cr8H50URs",
       "inLocalRepo": true,
-      "cloudRuns": 1,
-      "lifetimeUsd": 2.6178,
+      "cloudRuns": 7,
+      "lifetimeUsd": 3.0389,
       "referenceRun": {
         "status": "SUCCEEDED",
         "usd": 2.61780157279889,
@@ -86,9 +93,16 @@
       "name": "AVI",
       "actorId": "YYlwdzDbZjqydFcJQ",
       "inLocalRepo": true,
-      "cloudRuns": 0,
-      "lifetimeUsd": 0,
-      "referenceRun": null
+      "cloudRuns": 6,
+      "lifetimeUsd": 0.1296,
+      "referenceRun": {
+        "status": "FAILED",
+        "usd": 0.02329899560960945,
+        "startedAt": "2026-12-03T18:14:05.770Z",
+        "cu": 0.129,
+        "durationMin": 1.9,
+        "proxyGb": 0
+      }
     },
     {
       "name": "Grainger",
@@ -109,30 +123,44 @@
       "name": "Imperial Bag & Paper",
       "actorId": "dBpwb6p4tXuan7yvt",
       "inLocalRepo": true,
-      "cloudRuns": 0,
-      "lifetimeUsd": 0,
-      "referenceRun": null
+      "cloudRuns": 1,
+      "lifetimeUsd": 0.1725,
+      "referenceRun": {
+        "status": "SUCCEEDED",
+        "usd": 0.1725452758102556,
+        "startedAt": "2026-12-03T18:34:11.258Z",
+        "cu": 0.987,
+        "durationMin": 14.8,
+        "proxyGb": 0
+      }
     },
     {
       "name": "Jagger (CDW)",
       "actorId": "6wMU6OugwLeUsxKT9",
       "inLocalRepo": true,
-      "cloudRuns": 0,
-      "lifetimeUsd": 0,
-      "referenceRun": null
+      "cloudRuns": 1,
+      "lifetimeUsd": 0.8008,
+      "referenceRun": {
+        "status": "SUCCEEDED",
+        "usd": 0.8007577201785866,
+        "startedAt": "2026-12-03T18:34:10.491Z",
+        "cu": 4.514,
+        "durationMin": 67.7,
+        "proxyGb": 0
+      }
     },
     {
       "name": "Sigma-Aldrich",
       "actorId": "0fvgR1JjbvEef0feD",
       "inLocalRepo": true,
-      "cloudRuns": 3,
-      "lifetimeUsd": 2.1648,
+      "cloudRuns": 4,
+      "lifetimeUsd": 4.4734,
       "referenceRun": {
         "status": "SUCCEEDED",
-        "usd": 2.1269085828934378,
-        "startedAt": "2026-11-06T19:03:32.365Z",
-        "cu": 5.89,
-        "durationMin": 88.4,
+        "usd": 2.3085631025096083,
+        "startedAt": "2026-12-03T19:04:08.877Z",
+        "cu": 6.452,
+        "durationMin": 96.8,
         "proxyGb": 0
       }
     },
@@ -140,16 +168,23 @@
       "name": "Staples",
       "actorId": "6TdbGbcy7ZS2C1iMa",
       "inLocalRepo": true,
-      "cloudRuns": 0,
-      "lifetimeUsd": 0,
-      "referenceRun": null
+      "cloudRuns": 1,
+      "lifetimeUsd": 3.3712,
+      "referenceRun": {
+        "status": "SUCCEEDED",
+        "usd": 3.3712495696759364,
+        "startedAt": "2026-12-03T20:04:08.231Z",
+        "cu": 16.933,
+        "durationMin": 254.0,
+        "proxyGb": 0
+      }
     },
     {
       "name": "IDT",
       "actorId": "MSOzQ9fvzcd2EuG8D",
       "inLocalRepo": false,
-      "cloudRuns": 1,
-      "lifetimeUsd": 0.0155,
+      "cloudRuns": 2,
+      "lifetimeUsd": 0.0306,
       "referenceRun": {
         "status": "SUCCEEDED",
         "usd": 0.015511626177189415,
