@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-05T21:16:10.572145+00:00",
+  "generatedAt": "2026-12-06T21:16:12.167785+00:00",
   "account": {
     "username": "umich_bf_procurement",
     "planBasePriceUsd": 199,
@@ -14,9 +14,9 @@
     "maxMonthlyUsageUsd": 1000
   },
   "current": {
-    "monthlyUsageUsd": 361.26913419158694,
-    "monthlyActorComputeUnits": 1795.0803811805574,
-    "monthlyResidentialProxyGbytes": 0.23593667801469564,
+    "monthlyUsageUsd": 579.1653876758984,
+    "monthlyActorComputeUnits": 2893.364107916669,
+    "monthlyResidentialProxyGbytes": 0.43980626948177814,
     "actorCount": 44
   },
   "actors": [
@@ -40,8 +40,8 @@
       "name": "Fisher Scientific",
       "actorId": "2fxV4yIi7vVBJyr0v",
       "inLocalRepo": true,
-      "cloudRuns": 31,
-      "lifetimeUsd": 22.9882,
+      "cloudRuns": 59,
+      "lifetimeUsd": 41.6244,
       "referenceRun": {
         "status": "FAILED",
         "usd": 1.4645696100892829,
@@ -78,8 +78,8 @@
       "name": "Ferguson",
       "actorId": "zWa1i5e0cr8H50URs",
       "inLocalRepo": true,
-      "cloudRuns": 12,
-      "lifetimeUsd": 3.3577,
+      "cloudRuns": 13,
+      "lifetimeUsd": 3.489,
       "referenceRun": {
         "status": "SUCCEEDED",
         "usd": 2.61780157279889,
@@ -139,13 +139,13 @@
       "actorId": "6wMU6OugwLeUsxKT9",
       "inLocalRepo": true,
       "cloudRuns": 2,
-      "lifetimeUsd": 1.591,
+      "lifetimeUsd": 1.7593,
       "referenceRun": {
         "status": "SUCCEEDED",
-        "usd": 0.8007577201785866,
-        "startedAt": "2026-12-03T18:34:10.491Z",
-        "cu": 4.514,
-        "durationMin": 67.7,
+        "usd": 0.9585755307637281,
+        "startedAt": "2026-12-05T20:04:09.769Z",
+        "cu": 5.426,
+        "durationMin": 81.4,
         "proxyGb": 0
       }
     },
@@ -154,7 +154,7 @@
       "actorId": "0fvgR1JjbvEef0feD",
       "inLocalRepo": true,
       "cloudRuns": 5,
-      "lifetimeUsd": 6.238,
+      "lifetimeUsd": 6.6254,
       "referenceRun": {
         "status": "SUCCEEDED",
         "usd": 2.3085631025096083,
@@ -169,13 +169,13 @@
       "actorId": "6TdbGbcy7ZS2C1iMa",
       "inLocalRepo": true,
       "cloudRuns": 2,
-      "lifetimeUsd": 4.0521,
+      "lifetimeUsd": 6.8946,
       "referenceRun": {
         "status": "SUCCEEDED",
-        "usd": 3.3712495696759364,
-        "startedAt": "2026-12-03T20:04:08.231Z",
-        "cu": 16.933,
-        "durationMin": 254.0,
+        "usd": 3.523341323220494,
+        "startedAt": "2026-12-05T20:24:09.783Z",
+        "cu": 17.881,
+        "durationMin": 268.2,
         "proxyGb": 0
       }
     },
