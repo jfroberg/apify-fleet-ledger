@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-10T04:07:36.155061+00:00",
+  "generatedAt": "2026-12-11T06:34:39.501155+00:00",
   "account": {
     "username": "umich_bf_procurement",
     "planBasePriceUsd": 199,
@@ -14,10 +14,10 @@
     "maxMonthlyUsageUsd": 1000
   },
   "current": {
-    "monthlyUsageUsd": 681.0298720650519,
-    "monthlyActorComputeUnits": 3451.7023671527813,
+    "monthlyUsageUsd": 681.7314615294317,
+    "monthlyActorComputeUnits": 3454.885180000004,
     "monthlyResidentialProxyGbytes": 0.43980626948177814,
-    "actorCount": 44
+    "actorCount": 45
   },
   "actors": [
     {
@@ -108,8 +108,8 @@
       "name": "Grainger",
       "actorId": "31dvRegfepkUTcWOf",
       "inLocalRepo": true,
-      "cloudRuns": 8,
-      "lifetimeUsd": 20.6053,
+      "cloudRuns": 6,
+      "lifetimeUsd": 20.3009,
       "referenceRun": {
         "status": "SUCCEEDED",
         "usd": 19.758195457971063,
@@ -153,8 +153,8 @@
       "name": "Sigma-Aldrich",
       "actorId": "0fvgR1JjbvEef0feD",
       "inLocalRepo": true,
-      "cloudRuns": 5,
-      "lifetimeUsd": 6.6254,
+      "cloudRuns": 2,
+      "lifetimeUsd": 4.4605,
       "referenceRun": {
         "status": "SUCCEEDED",
         "usd": 2.3085631025096083,
