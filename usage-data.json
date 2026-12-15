@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-14T04:22:35.894653+00:00",
+  "generatedAt": "2026-12-15T10:47:26.900141+00:00",
   "account": {
     "username": "umich_bf_procurement",
     "planBasePriceUsd": 199,
@@ -14,8 +14,8 @@
     "maxMonthlyUsageUsd": 1000
   },
   "current": {
-    "monthlyUsageUsd": 782.2168045938287,
-    "monthlyActorComputeUnits": 3896.9194540972276,
+    "monthlyUsageUsd": 782.7666083806672,
+    "monthlyActorComputeUnits": 3899.1906511111165,
     "monthlyResidentialProxyGbytes": 0.7067203614860773,
     "actorCount": 45
   },
@@ -40,14 +40,14 @@
       "name": "Fisher Scientific",
       "actorId": "2fxV4yIi7vVBJyr0v",
       "inLocalRepo": true,
-      "cloudRuns": 81,
-      "lifetimeUsd": 57.008,
+      "cloudRuns": 79,
+      "lifetimeUsd": 54.7695,
       "referenceRun": {
-        "status": "FAILED",
-        "usd": 1.4645696100892829,
-        "startedAt": "2026-11-13T01:01:13.765Z",
-        "cu": 4.44,
-        "durationMin": 66.6,
+        "status": "SUCCEEDED",
+        "usd": 1.0261297108532592,
+        "startedAt": "2026-12-12T04:54:06.389Z",
+        "cu": 3.132,
+        "durationMin": 47.0,
         "proxyGb": 0
       }
     },
@@ -55,9 +55,16 @@
       "name": "DigiKey",
       "actorId": "jrUOfWXFUMUTr6sdB",
       "inLocalRepo": true,
-      "cloudRuns": 0,
-      "lifetimeUsd": 0,
-      "referenceRun": null
+      "cloudRuns": 1,
+      "lifetimeUsd": 0.01,
+      "referenceRun": {
+        "status": "SUCCEEDED",
+        "usd": 0.01001615462902569,
+        "startedAt": "2026-12-14T18:43:44.560Z",
+        "cu": 0.059,
+        "durationMin": 0.9,
+        "proxyGb": 0
+      }
     },
     {
       "name": "CST",
@@ -78,14 +85,14 @@
       "name": "Ferguson",
       "actorId": "zWa1i5e0cr8H50URs",
       "inLocalRepo": true,
-      "cloudRuns": 19,
-      "lifetimeUsd": 3.8815,
+      "cloudRuns": 18,
+      "lifetimeUsd": 1.2637,
       "referenceRun": {
-        "status": "SUCCEEDED",
-        "usd": 2.61780157279889,
-        "startedAt": "2026-11-13T00:20:48.708Z",
-        "cu": 15.453,
-        "durationMin": 231.8,
+        "status": "FAILED",
+        "usd": 0.07649428728659319,
+        "startedAt": "2026-12-05T20:54:10.203Z",
+        "cu": 0.466,
+        "durationMin": 7.0,
         "proxyGb": 0
       }
     },
@@ -108,16 +115,9 @@
       "name": "Grainger",
       "actorId": "31dvRegfepkUTcWOf",
       "inLocalRepo": true,
-      "cloudRuns": 6,
-      "lifetimeUsd": 20.3009,
-      "referenceRun": {
-        "status": "SUCCEEDED",
-        "usd": 19.758195457971063,
-        "startedAt": "2026-11-13T19:30:12.513Z",
-        "cu": 61.647,
-        "durationMin": 462.4,
-        "proxyGb": 0.0844
-      }
+      "cloudRuns": 0,
+      "lifetimeUsd": 0,
+      "referenceRun": null
     },
     {
       "name": "Imperial Bag & Paper",
