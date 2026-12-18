@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-17T18:24:43.159467+00:00",
+  "generatedAt": "2026-12-18T18:05:25.411660+00:00",
   "account": {
     "username": "umich_bf_procurement",
     "planBasePriceUsd": 199,
@@ -14,9 +14,9 @@
     "maxMonthlyUsageUsd": 1000
   },
   "current": {
-    "monthlyUsageUsd": 783.9764147499292,
-    "monthlyActorComputeUnits": 3904.3165968750054,
-    "monthlyResidentialProxyGbytes": 0.7067203614860773,
+    "monthlyUsageUsd": 787.6326162012466,
+    "monthlyActorComputeUnits": 3922.004309652783,
+    "monthlyResidentialProxyGbytes": 0.7399457078427076,
     "actorCount": 45
   },
   "actors": [
@@ -24,24 +24,38 @@
       "name": "B&H",
       "actorId": "uyT70x2TgZ8Fgalcb",
       "inLocalRepo": true,
-      "cloudRuns": 0,
-      "lifetimeUsd": 0,
-      "referenceRun": null
+      "cloudRuns": 1,
+      "lifetimeUsd": 0.1263,
+      "referenceRun": {
+        "status": "FAILED",
+        "usd": 0.12625172507729465,
+        "startedAt": "2026-12-17T22:32:25.923Z",
+        "cu": 0.776,
+        "durationMin": 11.6,
+        "proxyGb": 0
+      }
     },
     {
       "name": "Mozart / Medline",
       "actorId": "ADnb6IYpm1Pp3gB79",
       "inLocalRepo": true,
-      "cloudRuns": 0,
-      "lifetimeUsd": 0,
-      "referenceRun": null
+      "cloudRuns": 4,
+      "lifetimeUsd": 0.357,
+      "referenceRun": {
+        "status": "SUCCEEDED",
+        "usd": 0.17094343984180005,
+        "startedAt": "2026-12-18T16:21:11.322Z",
+        "cu": 0.994,
+        "durationMin": 7.5,
+        "proxyGb": 0
+      }
     },
     {
       "name": "Fisher Scientific",
       "actorId": "2fxV4yIi7vVBJyr0v",
       "inLocalRepo": true,
-      "cloudRuns": 79,
-      "lifetimeUsd": 54.7695,
+      "cloudRuns": 83,
+      "lifetimeUsd": 55.0211,
       "referenceRun": {
         "status": "SUCCEEDED",
         "usd": 1.0261297108532592,
@@ -55,14 +69,14 @@
       "name": "DigiKey",
       "actorId": "jrUOfWXFUMUTr6sdB",
       "inLocalRepo": true,
-      "cloudRuns": 1,
-      "lifetimeUsd": 0.01,
+      "cloudRuns": 2,
+      "lifetimeUsd": 0.0324,
       "referenceRun": {
         "status": "SUCCEEDED",
-        "usd": 0.01001615462902569,
-        "startedAt": "2026-12-14T18:43:44.560Z",
-        "cu": 0.059,
-        "durationMin": 0.9,
+        "usd": 0.022361651825734973,
+        "startedAt": "2026-12-17T22:32:25.940Z",
+        "cu": 0.134,
+        "durationMin": 2.0,
         "proxyGb": 0
       }
     },
@@ -70,8 +84,8 @@
       "name": "CST",
       "actorId": "4WnfDZ2qY3ptiDe0J",
       "inLocalRepo": true,
-      "cloudRuns": 3,
-      "lifetimeUsd": 0.582,
+      "cloudRuns": 4,
+      "lifetimeUsd": 0.5942,
       "referenceRun": {
         "status": "SUCCEEDED",
         "usd": 0.19527882762243676,
@@ -85,14 +99,14 @@
       "name": "Ferguson",
       "actorId": "zWa1i5e0cr8H50URs",
       "inLocalRepo": true,
-      "cloudRuns": 18,
-      "lifetimeUsd": 1.2637,
+      "cloudRuns": 20,
+      "lifetimeUsd": 1.4375,
       "referenceRun": {
         "status": "FAILED",
-        "usd": 0.07649428728659319,
-        "startedAt": "2026-12-05T20:54:10.203Z",
-        "cu": 0.466,
-        "durationMin": 7.0,
+        "usd": 0.09895523197699471,
+        "startedAt": "2026-12-18T00:13:28.900Z",
+        "cu": 0.603,
+        "durationMin": 9.0,
         "proxyGb": 0
       }
     },
@@ -100,8 +114,8 @@
       "name": "AVI",
       "actorId": "YYlwdzDbZjqydFcJQ",
       "inLocalRepo": true,
-      "cloudRuns": 18,
-      "lifetimeUsd": 0.4041,
+      "cloudRuns": 19,
+      "lifetimeUsd": 0.4252,
       "referenceRun": {
         "status": "FAILED",
         "usd": 0.029260935715978015,
@@ -115,16 +129,23 @@
       "name": "Grainger",
       "actorId": "31dvRegfepkUTcWOf",
       "inLocalRepo": true,
-      "cloudRuns": 0,
-      "lifetimeUsd": 0,
-      "referenceRun": null
+      "cloudRuns": 1,
+      "lifetimeUsd": 0.1787,
+      "referenceRun": {
+        "status": "SUCCEEDED",
+        "usd": 0.17871814452952958,
+        "startedAt": "2026-12-17T22:32:25.916Z",
+        "cu": 0.236,
+        "durationMin": 3.5,
+        "proxyGb": 0.0186
+      }
     },
     {
       "name": "Imperial Bag & Paper",
       "actorId": "dBpwb6p4tXuan7yvt",
       "inLocalRepo": true,
-      "cloudRuns": 3,
-      "lifetimeUsd": 0.5018,
+      "cloudRuns": 4,
+      "lifetimeUsd": 0.5946,
       "referenceRun": {
         "status": "SUCCEEDED",
         "usd": 0.1725452758102556,
@@ -138,8 +159,8 @@
       "name": "Jagger (CDW)",
       "actorId": "6wMU6OugwLeUsxKT9",
       "inLocalRepo": true,
-      "cloudRuns": 3,
-      "lifetimeUsd": 2.8256,
+      "cloudRuns": 4,
+      "lifetimeUsd": 2.8439,
       "referenceRun": {
         "status": "SUCCEEDED",
         "usd": 1.066239851293814,
@@ -153,8 +174,8 @@
       "name": "Sigma-Aldrich",
       "actorId": "0fvgR1JjbvEef0feD",
       "inLocalRepo": true,
-      "cloudRuns": 3,
-      "lifetimeUsd": 6.847,
+      "cloudRuns": 4,
+      "lifetimeUsd": 6.8657,
       "referenceRun": {
         "status": "SUCCEEDED",
         "usd": 2.386473604600054,
@@ -168,8 +189,8 @@
       "name": "Staples",
       "actorId": "6TdbGbcy7ZS2C1iMa",
       "inLocalRepo": true,
-      "cloudRuns": 3,
-      "lifetimeUsd": 10.3174,
+      "cloudRuns": 4,
+      "lifetimeUsd": 10.4353,
       "referenceRun": {
         "status": "SUCCEEDED",
         "usd": 3.523341323220494,
@@ -183,8 +204,8 @@
       "name": "IDT",
       "actorId": "MSOzQ9fvzcd2EuG8D",
       "inLocalRepo": false,
-      "cloudRuns": 4,
-      "lifetimeUsd": 0.0629,
+      "cloudRuns": 5,
+      "lifetimeUsd": 0.0764,
       "referenceRun": {
         "status": "SUCCEEDED",
         "usd": 0.01626036631439527,
@@ -198,9 +219,16 @@
       "name": "Eurofins",
       "actorId": "HlARNGkqiyBuDLuTw",
       "inLocalRepo": false,
-      "cloudRuns": 0,
-      "lifetimeUsd": 0,
-      "referenceRun": null
+      "cloudRuns": 1,
+      "lifetimeUsd": 0.0238,
+      "referenceRun": {
+        "status": "SUCCEEDED",
+        "usd": 0.023834527122383153,
+        "startedAt": "2026-12-17T22:32:25.928Z",
+        "cu": 0.135,
+        "durationMin": 8.1,
+        "proxyGb": 0
+      }
     },
     {
       "name": "Jemtech",
