@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-18T18:05:25.411660+00:00",
+  "generatedAt": "2026-12-19T17:36:32.832359+00:00",
   "account": {
     "username": "umich_bf_procurement",
     "planBasePriceUsd": 199,
@@ -14,9 +14,9 @@
     "maxMonthlyUsageUsd": 1000
   },
   "current": {
-    "monthlyUsageUsd": 787.6326162012466,
-    "monthlyActorComputeUnits": 3922.004309652783,
-    "monthlyResidentialProxyGbytes": 0.7399457078427076,
+    "monthlyUsageUsd": 805.1200029980004,
+    "monthlyActorComputeUnits": 4011.327933680561,
+    "monthlyResidentialProxyGbytes": 0.9043809119611979,
     "actorCount": 45
   },
   "actors": [
@@ -24,14 +24,14 @@
       "name": "B&H",
       "actorId": "uyT70x2TgZ8Fgalcb",
       "inLocalRepo": true,
-      "cloudRuns": 1,
-      "lifetimeUsd": 0.1263,
+      "cloudRuns": 2,
+      "lifetimeUsd": 0.254,
       "referenceRun": {
         "status": "FAILED",
-        "usd": 0.12625172507729465,
-        "startedAt": "2026-12-17T22:32:25.923Z",
-        "cu": 0.776,
-        "durationMin": 11.6,
+        "usd": 0.1277215106838713,
+        "startedAt": "2026-12-18T22:23:40.016Z",
+        "cu": 0.785,
+        "durationMin": 11.8,
         "proxyGb": 0
       }
     },
@@ -39,14 +39,14 @@
       "name": "Mozart / Medline",
       "actorId": "ADnb6IYpm1Pp3gB79",
       "inLocalRepo": true,
-      "cloudRuns": 4,
-      "lifetimeUsd": 0.357,
+      "cloudRuns": 27,
+      "lifetimeUsd": 6.8597,
       "referenceRun": {
-        "status": "SUCCEEDED",
-        "usd": 0.17094343984180005,
-        "startedAt": "2026-12-18T16:21:11.322Z",
-        "cu": 0.994,
-        "durationMin": 7.5,
+        "status": "TIMED-OUT",
+        "usd": 1.1687504246571487,
+        "startedAt": "2026-12-18T19:47:57.556Z",
+        "cu": 6.666,
+        "durationMin": 50.0,
         "proxyGb": 0
       }
     },
@@ -99,14 +99,14 @@
       "name": "Ferguson",
       "actorId": "zWa1i5e0cr8H50URs",
       "inLocalRepo": true,
-      "cloudRuns": 20,
-      "lifetimeUsd": 1.4375,
+      "cloudRuns": 21,
+      "lifetimeUsd": 1.5367,
       "referenceRun": {
         "status": "FAILED",
-        "usd": 0.09895523197699471,
-        "startedAt": "2026-12-18T00:13:28.900Z",
-        "cu": 0.603,
-        "durationMin": 9.0,
+        "usd": 0.09919376072790376,
+        "startedAt": "2026-12-18T22:23:39.597Z",
+        "cu": 0.605,
+        "durationMin": 9.1,
         "proxyGb": 0
       }
     },
@@ -114,8 +114,8 @@
       "name": "AVI",
       "actorId": "YYlwdzDbZjqydFcJQ",
       "inLocalRepo": true,
-      "cloudRuns": 19,
-      "lifetimeUsd": 0.4252,
+      "cloudRuns": 20,
+      "lifetimeUsd": 0.4485,
       "referenceRun": {
         "status": "FAILED",
         "usd": 0.029260935715978015,
@@ -219,8 +219,8 @@
       "name": "Eurofins",
       "actorId": "HlARNGkqiyBuDLuTw",
       "inLocalRepo": false,
-      "cloudRuns": 1,
-      "lifetimeUsd": 0.0238,
+      "cloudRuns": 4,
+      "lifetimeUsd": 0.0638,
       "referenceRun": {
         "status": "SUCCEEDED",
         "usd": 0.023834527122383153,
