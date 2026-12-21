@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-20T17:44:01.095462+00:00",
+  "generatedAt": "2026-12-21T21:39:30.923578+00:00",
   "account": {
     "username": "umich_bf_procurement",
     "planBasePriceUsd": 199,
@@ -14,8 +14,8 @@
     "maxMonthlyUsageUsd": 1000
   },
   "current": {
-    "monthlyUsageUsd": 805.5557797360651,
-    "monthlyActorComputeUnits": 4013.170093125005,
+    "monthlyUsageUsd": 806.0040886544647,
+    "monthlyActorComputeUnits": 4014.9832928472274,
     "monthlyResidentialProxyGbytes": 0.9043809119611979,
     "actorCount": 45
   },
@@ -69,14 +69,14 @@
       "name": "DigiKey",
       "actorId": "jrUOfWXFUMUTr6sdB",
       "inLocalRepo": true,
-      "cloudRuns": 2,
-      "lifetimeUsd": 0.0324,
+      "cloudRuns": 6,
+      "lifetimeUsd": 0.1344,
       "referenceRun": {
         "status": "SUCCEEDED",
-        "usd": 0.022361651825734973,
-        "startedAt": "2026-12-17T22:32:25.940Z",
-        "cu": 0.134,
-        "durationMin": 2.0,
+        "usd": 0.030833312620834677,
+        "startedAt": "2026-12-21T03:35:41.381Z",
+        "cu": 0.184,
+        "durationMin": 2.8,
         "proxyGb": 0
       }
     },
