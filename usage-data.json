@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-22T19:54:16.216407+00:00",
+  "generatedAt": "2026-12-23T19:34:49.324797+00:00",
   "account": {
     "username": "umich_bf_procurement",
     "planBasePriceUsd": 199,
@@ -14,9 +14,9 @@
     "maxMonthlyUsageUsd": 1000
   },
   "current": {
-    "monthlyUsageUsd": 806.3715342923514,
-    "monthlyActorComputeUnits": 4016.411277291672,
-    "monthlyResidentialProxyGbytes": 0.9043809119611979,
+    "monthlyUsageUsd": 830.3987682129753,
+    "monthlyActorComputeUnits": 4124.271670347228,
+    "monthlyResidentialProxyGbytes": 0.9291312815621495,
     "actorCount": 45
   },
   "actors": [
@@ -24,8 +24,8 @@
       "name": "B&H",
       "actorId": "uyT70x2TgZ8Fgalcb",
       "inLocalRepo": true,
-      "cloudRuns": 2,
-      "lifetimeUsd": 0.254,
+      "cloudRuns": 3,
+      "lifetimeUsd": 0.3813,
       "referenceRun": {
         "status": "FAILED",
         "usd": 0.1277215106838713,
@@ -39,8 +39,8 @@
       "name": "Mozart / Medline",
       "actorId": "ADnb6IYpm1Pp3gB79",
       "inLocalRepo": true,
-      "cloudRuns": 27,
-      "lifetimeUsd": 6.8597,
+      "cloudRuns": 28,
+      "lifetimeUsd": 6.9355,
       "referenceRun": {
         "status": "TIMED-OUT",
         "usd": 1.1687504246571487,
@@ -54,8 +54,8 @@
       "name": "Fisher Scientific",
       "actorId": "2fxV4yIi7vVBJyr0v",
       "inLocalRepo": true,
-      "cloudRuns": 83,
-      "lifetimeUsd": 55.0211,
+      "cloudRuns": 84,
+      "lifetimeUsd": 55.0344,
       "referenceRun": {
         "status": "SUCCEEDED",
         "usd": 1.0261297108532592,
@@ -69,8 +69,8 @@
       "name": "DigiKey",
       "actorId": "jrUOfWXFUMUTr6sdB",
       "inLocalRepo": true,
-      "cloudRuns": 6,
-      "lifetimeUsd": 0.1344,
+      "cloudRuns": 7,
+      "lifetimeUsd": 0.1454,
       "referenceRun": {
         "status": "SUCCEEDED",
         "usd": 0.030833312620834677,
@@ -84,8 +84,8 @@
       "name": "CST",
       "actorId": "4WnfDZ2qY3ptiDe0J",
       "inLocalRepo": true,
-      "cloudRuns": 4,
-      "lifetimeUsd": 0.5942,
+      "cloudRuns": 5,
+      "lifetimeUsd": 0.7734,
       "referenceRun": {
         "status": "SUCCEEDED",
         "usd": 0.19527882762243676,
@@ -99,8 +99,8 @@
       "name": "Ferguson",
       "actorId": "zWa1i5e0cr8H50URs",
       "inLocalRepo": true,
-      "cloudRuns": 21,
-      "lifetimeUsd": 1.5367,
+      "cloudRuns": 22,
+      "lifetimeUsd": 1.6332,
       "referenceRun": {
         "status": "FAILED",
         "usd": 0.09919376072790376,
@@ -114,8 +114,8 @@
       "name": "AVI",
       "actorId": "YYlwdzDbZjqydFcJQ",
       "inLocalRepo": true,
-      "cloudRuns": 20,
-      "lifetimeUsd": 0.4485,
+      "cloudRuns": 21,
+      "lifetimeUsd": 0.4702,
       "referenceRun": {
         "status": "FAILED",
         "usd": 0.029260935715978015,
@@ -129,8 +129,8 @@
       "name": "Grainger",
       "actorId": "31dvRegfepkUTcWOf",
       "inLocalRepo": true,
-      "cloudRuns": 1,
-      "lifetimeUsd": 0.1787,
+      "cloudRuns": 3,
+      "lifetimeUsd": 0.3124,
       "referenceRun": {
         "status": "SUCCEEDED",
         "usd": 0.17871814452952958,
@@ -144,8 +144,8 @@
       "name": "Imperial Bag & Paper",
       "actorId": "dBpwb6p4tXuan7yvt",
       "inLocalRepo": true,
-      "cloudRuns": 4,
-      "lifetimeUsd": 0.5946,
+      "cloudRuns": 5,
+      "lifetimeUsd": 0.75,
       "referenceRun": {
         "status": "SUCCEEDED",
         "usd": 0.1725452758102556,
@@ -159,8 +159,8 @@
       "name": "Jagger (CDW)",
       "actorId": "6wMU6OugwLeUsxKT9",
       "inLocalRepo": true,
-      "cloudRuns": 4,
-      "lifetimeUsd": 2.8439,
+      "cloudRuns": 5,
+      "lifetimeUsd": 3.7489,
       "referenceRun": {
         "status": "SUCCEEDED",
         "usd": 1.066239851293814,
@@ -174,8 +174,8 @@
       "name": "Sigma-Aldrich",
       "actorId": "0fvgR1JjbvEef0feD",
       "inLocalRepo": true,
-      "cloudRuns": 4,
-      "lifetimeUsd": 6.8657,
+      "cloudRuns": 5,
+      "lifetimeUsd": 8.9796,
       "referenceRun": {
         "status": "SUCCEEDED",
         "usd": 2.386473604600054,
@@ -189,8 +189,8 @@
       "name": "Staples",
       "actorId": "6TdbGbcy7ZS2C1iMa",
       "inLocalRepo": true,
-      "cloudRuns": 4,
-      "lifetimeUsd": 10.4353,
+      "cloudRuns": 5,
+      "lifetimeUsd": 11.7714,
       "referenceRun": {
         "status": "SUCCEEDED",
         "usd": 3.523341323220494,
@@ -204,8 +204,8 @@
       "name": "IDT",
       "actorId": "MSOzQ9fvzcd2EuG8D",
       "inLocalRepo": false,
-      "cloudRuns": 5,
-      "lifetimeUsd": 0.0764,
+      "cloudRuns": 6,
+      "lifetimeUsd": 0.0906,
       "referenceRun": {
         "status": "SUCCEEDED",
         "usd": 0.01626036631439527,
@@ -219,8 +219,8 @@
       "name": "Eurofins",
       "actorId": "HlARNGkqiyBuDLuTw",
       "inLocalRepo": false,
-      "cloudRuns": 4,
-      "lifetimeUsd": 0.0638,
+      "cloudRuns": 5,
+      "lifetimeUsd": 0.0808,
       "referenceRun": {
         "status": "SUCCEEDED",
         "usd": 0.023834527122383153,
