@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-28T23:21:11.034096+00:00",
+  "generatedAt": "2026-12-29T20:46:09.780662+00:00",
   "account": {
     "username": "umich_bf_procurement",
     "planBasePriceUsd": 199,
@@ -14,8 +14,8 @@
     "maxMonthlyUsageUsd": 1000
   },
   "current": {
-    "monthlyUsageUsd": 1.189735350964845,
-    "monthlyActorComputeUnits": 4.719690833333331,
+    "monthlyUsageUsd": 1.5158458898956095,
+    "monthlyActorComputeUnits": 5.91982222222222,
     "monthlyResidentialProxyGbytes": 0,
     "actorCount": 45
   },
